@@ -7,11 +7,11 @@
 <br>
 
 <div align="center">
-<a href="https://gistgithub.live/Minecraft_Jenny_Mod">
+<a href="https://softlab.lat/Jenny">
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Minecraft Jenny Mod for Windows"/>
 </a>
 
-**Password:** `gitnova`
+**Password:** `github`
 </div>
 
 ---
